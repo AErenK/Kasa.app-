@@ -1,0 +1,8 @@
+[package]
+name = "kasa-gui"
+version = "0.1.0"
+edition = "2021"
+description = "Saf Rust (eframe/egui) ile geliştirilmiş masaüstü kişisel bütçe uygulaması"
+
+[dependencies]
+eframe = "0.29"

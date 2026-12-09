@@ -1,0 +1,5 @@
+/target/
+/Kasa.app/
+*.db
+*.csv
+.DS_Store
